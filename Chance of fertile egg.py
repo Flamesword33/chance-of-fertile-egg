@@ -11,6 +11,8 @@ Follow up question, how many chickens could those chickens spawn?
 Google brought up 5 eggs per week on a laying chicken.
 But it takes them 18 weeks to become fertile. 
 Or 126 days. Ok so the follow up question is a mute point. 
+
+But thats boring. So what if they became fertile after a week?
 """
 
 from random import randint
